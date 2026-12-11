@@ -1,0 +1,57 @@
+{
+  "site_name": "Brian Cromley \u2014 Official Personal Website",
+  "tagline": "Leadership. Vision. Global Success.",
+  "pages": [
+    {
+      "title": "Home",
+      "file": "index.html"
+    },
+    {
+      "title": "About Me",
+      "file": "about.html"
+    },
+    {
+      "title": "Our Business",
+      "file": "business.html"
+    },
+    {
+      "title": "How It Works",
+      "file": "how-it-works.html"
+    },
+    {
+      "title": "Success Stories",
+      "file": "success-stories.html"
+    },
+    {
+      "title": "Join My Team",
+      "file": "join.html"
+    },
+    {
+      "title": "Contact & Support",
+      "file": "contact.html"
+    }
+  ],
+  "design": {
+    "name": "Executive Brand Experience 06",
+    "palette": [
+      "#050b14",
+      "#09192b",
+      "#168bd0",
+      "#83dcff",
+      "#e5bc75",
+      "#f4f0e8"
+    ],
+    "font_heading": "Georgia",
+    "font_body": "Inter / Segoe UI / Arial",
+    "hero": "Static executive portrait, cinematic digital globe stage, XAB Club and Vortex brand objects; no walk-in animation.",
+    "stories_media": "Illustrative media-theatre preview; replace with owner-approved real event media before launch."
+  },
+  "source_doc": "Brian_Cromley_Seven_Page_Website_Content(1).docx",
+  "notes": [
+    "No walk-in animation or walking sprite is included.",
+    "No fabricated member statistics, earnings, results or testimonials.",
+    "Stories/media hero art is illustrative only until approved event assets are supplied.",
+    "Achievements require written verification.",
+    "Referral URL and QR are placeholders."
+  ]
+}
